@@ -1,4 +1,4 @@
-[Imgur](https://i.imgur.com/umDGjj2.png)
+![Imgur](https://i.imgur.com/umDGjj2.png)
 # Arquitectura de Software
 ### Proyecto de software: UNdomicilio
 Caso de estudio: Domicilios.com
