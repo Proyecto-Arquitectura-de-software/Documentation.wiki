@@ -1,5 +1,5 @@
 # TABLA DE CONTENIDO
-[INTRODUCCIÓN](#markdown-header-Introduccion)
+[INTRODUCCIÓN](#markdown-header-introduccion)
 - Nombre del sistema de software
 - Descripción del sistema de software
 
