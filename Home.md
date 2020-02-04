@@ -1,5 +1,5 @@
 # TABLA DE CONTENIDO
-[INTRODUCCIÓN](https://github.com/Proyecto-Arquitectura-de-software/Documentation/wiki/Introduction#introducci%C3%93n)
+[INTRODUCCIÓN](#markdown-header-Introduccion)
 - Nombre del sistema de software
 - Descripción del sistema de software
 
