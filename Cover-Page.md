@@ -1,4 +1,4 @@
-![Logo](https://drive.google.com/file/d/1GjRy_RZoSQkjbJCSLMf0-v8m_RmBKPz_/view?usp=sharing)
+![Logo](https://medellin.unal.edu.co/eventos/panam2018/images/imagenes/organizan_2.png)
 # Arquitectura de Software
 ### Proyecto de software: UNdomicilio
 Caso de estudio: Domicilios.com
