@@ -1,5 +1,5 @@
 # INTRODUCCIÓN
-### Nombre del sistema de software
+## Nombre del sistema de software
 Este documento denominado Documento de Descripción de Arquitectura (ADD),
 tiene la finalidad de describir desde diversas perspectivas, la aplicación de software
 que se va a desarrollar durante el segundo semestre académico 2019-II, de manera
@@ -7,7 +7,7 @@ que sea entendible por los distintos stakeholders o interesados.
 El nombre de la aplicación es: UNdomicilio, la cual se deriva de la ya existente
 domicilios.com.
 
-### Descripción del sistema de software
+## Descripción del sistema de software
 Está aplicación, tomará como base la plataforma existente Domicilios.com,
 buscando ser un prototipo de la ya mencionada con los requerimientos más básicos
 tanto funcionales como no funcionales.
