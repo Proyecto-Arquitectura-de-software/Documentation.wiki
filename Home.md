@@ -1,5 +1,5 @@
 # TABLA DE CONTENIDO
-## INTRODUCCIÓN
+**INTRODUCCIÓN**
 - Nombre del sistema de software
 - Descripción del sistema de software
 
